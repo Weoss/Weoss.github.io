@@ -1,5 +1,19 @@
 [
   {
+    "id": "3",
+    "title": "Sakura Cupid",
+    "developer": "Winged Cloud",
+    "year": "2018",
+    "steamAppId": "733740",
+    "poster": "https://github.com/Weoss/Weoss.github.io/blob/main/img/sakuracupid-poster.jpg",
+    "description": "Лилим - ленивый купидон, изгнанная с Небес, - случайно влюбляет в себя земную девушку, пытаясь урвать бесплатный кофе",
+    "status": "В работе",
+    "statusPercent": "0.00%",
+    "patch18": "Установлен",
+    "achievements": "Работают",
+    "releases": []
+  },
+  {
     "id": "2",
     "title": "Sakura Gym Girls",
     "developer": "Winged Cloud",
