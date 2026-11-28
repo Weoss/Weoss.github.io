@@ -1,5 +1,19 @@
 [
   {
+    "id": "2",
+    "title": "Sakura Gym Girls",
+    "developer": "Winged Cloud",
+    "year": "2022",
+    "steamAppId": "2017640",
+    "poster": "https://github.com/Weoss/Weoss.github.io/blob/main/img/sakuragymgirls-poster.jpg",
+    "description": "Сёхэй - обычный парень, который работает в книжном магазине вместе со своей милой и застенчивой коллегой Асой. Его жизнь ничем не примечательна, пока Аса не предлагает им записаться в местный спортзал. Там Сёхэй знакомится с двумя привлекательными девушками, и его личная жизнь начинает налаживаться",
+    "status": "В работе",
+    "statusPercent": "0.00%",
+    "patch18": "Установлен",
+    "achievements": "Работают",
+    "releases": []
+  },
+  {
     "id": "1",
     "title": "DayAndNight | Ririyeye | 日日夜夜",
     "developer": "PEARFLOWER",
